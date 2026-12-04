@@ -167,6 +167,29 @@ Core capabilities include:
 
 See [MediaOS](MEDIAOS.md) for the initial data model, scoring system, review workflow, provider integration, and delivery sequence.
 
+### FinanceOS
+
+**Goal:** Provide a unified, explainable view of financial state and help improve debt, income, cash flow, savings, and long-term financial stability.
+
+FinanceOS should aggregate approved financial data, identify meaningful changes, forecast upcoming risks, and convert complex account activity into a bounded set of useful actions. It is the authoritative financial-context layer for DannyOS; PurchaseOS remains the stricter review gate for individual discretionary purchases.
+
+Core capabilities include:
+
+- A unified ledger for accounts, transactions, transfers, income, bills, debts, assets, and liabilities.
+- Explainable transaction classification with confidence, provenance, corrections, and review queues.
+- Historical and forecast cash flow with expected, conservative, and best-case scenarios.
+- Flexible budgets, category targets, sinking funds, and safe-to-spend estimates.
+- Debt balances, interest, minimum payments, payoff strategies, utilization, and projected payoff dates.
+- Income reliability, variability, concentration, and progress toward stable-income targets.
+- Bill, subscription, renewal, price-increase, duplicate-service, and failed-payment detection.
+- Emergency funds, savings goals, financial independence, and net-worth tracking.
+- Bounded insights for anomalies, avoidable costs, important trends, and goal progress.
+- Scenario planning for income changes, debt payments, recurring costs, major purchases, and savings targets.
+- AI-assisted financial reviews that distinguish facts, estimates, forecasts, and recommendations.
+- Read-only-first financial integrations with explicit approval required for every external action.
+
+See [FinanceOS](FINANCEOS.md) for the proposed ledger, forecasting, debt, income, budgeting, insight, security, and delivery models.
+
 ### PurchaseOS
 
 **Goal:** Reduce impulse spending and protect debt-reduction, income, savings, and financial-stability goals through mandatory delay, structured justification, and conservative AI-assisted review.

@@ -199,13 +199,14 @@ PurchaseOS should account for ADHD, OCD, autism, and overlapping needs without t
 ## DannyOS integrations
 
 - **Dashboard:** show pending decisions, money retained, cooling-off status, and goal impact without creating shopping prompts.
+- **FinanceOS:** supply current debt, income, cash-flow, savings, budget, and opportunity-cost context without bypassing PurchaseOS review rules.
 - **CalendarOS:** schedule bounded review sessions and return deadlines without filling the calendar with purchase pressure.
 - **Gmail:** identify approved receipts, order confirmations, cancellations, and returns.
 - **Notion:** provide a private purchase-decision database, supporting notes, and long-term review history.
 - **Local AI:** conduct private decision reviews and classification locally when practical.
 - **Self-hosted storage:** retain receipts, research summaries, and decision history under user control.
 
-PurchaseOS may later integrate with a broader financial module, but it should not require public exposure of debt, income, account balances, or purchase history.
+FinanceOS should provide the authoritative financial context for PurchaseOS, but PurchaseOS should retain its own cooling-off periods, anti-urgency rules, justification requirements, and conservative decision policy. Neither module should require public exposure of debt, income, account balances, or purchase history.
 
 ## Privacy and control
 
