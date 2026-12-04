@@ -167,6 +167,27 @@ Core capabilities include:
 
 See [MediaOS](MEDIAOS.md) for the initial data model, scoring system, review workflow, provider integration, and delivery sequence.
 
+### PurchaseOS
+
+**Goal:** Reduce impulse spending and protect debt-reduction, income, savings, and financial-stability goals through mandatory delay, structured justification, and conservative AI-assisted review.
+
+PurchaseOS should treat a potential purchase as a decision to evaluate rather than a task to complete. Discretionary purchases should enter a waiting period, survive an explicit review of reasons for and against buying, and receive a recommendation that defaults toward not spending when the evidence is weak.
+
+Core capabilities include:
+
+- A purchase-intention inbox for products, prices, links, reasons, triggers, alternatives, and full expected cost.
+- Mandatory cooling-off periods that grow with price, recurring commitment, financing, and uncertainty.
+- Anti-urgency rules under which sales, countdowns, coupons, low-stock warnings, and fear of missing out never shorten the wait and instead count against the purchase.
+- Required AI conversations that challenge rationalizations, ask follow-up questions, and compare the item with existing alternatives.
+- Explicit arguments for buying and not buying, with a conservative recommendation rather than artificial neutrality.
+- Opportunity-cost analysis tied to debt repayment, emergency savings, income stability, and income-building priorities.
+- Separate expedited handling for legitimate essentials and emergencies, without treating commercial urgency as an emergency.
+- After-purchase tracking for receipts, returns, actual use, satisfaction, regret, and unexpected costs.
+- Voluntary Android and browser barriers that make impulsive bypass difficult while preserving a deliberate recovery process.
+- ADHD-, OCD-, and autism-informed interaction design that creates useful friction without shame, panic, or compulsive checking.
+
+See [PurchaseOS](PURCHASEOS.md) for the proposed decision policy, review questions, enforcement model, financial context, and delivery sequence.
+
 ### ContactOS
 
 **Goal:** Provide one private, unified view of meaningful personal and professional relationships and support more intentional relationship maintenance.
