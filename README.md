@@ -53,6 +53,18 @@ Core capabilities include:
 
 See [CalendarOS](CALENDAROS.md) for the initial planning model, operating ceremonies, scheduling rules, and delivery sequence.
 
+### EventOS
+
+**Goal.** Stay informed about enjoyable events today, tomorrow, and over the next seven days, at home in Boise or while traveling.
+
+See [EventOS](EVENTOS.md) for location-aware discovery, digests, and how it connects to ConcertOS and trip planning.
+
+### TravelOS
+
+**Goal.** Prepare for trips, keep a flexible pre-itinerary, and verify everything is packed for departure and the return home.
+
+See [TravelOS](TRAVELOS.md) for guided packing, progress tracking, packing photos, return verification, and booking.
+
 ### ConcertOS
 
 **Goal:** Reduce missed concert opportunities and ensure that ticket purchases receive timely follow-through after interest is confirmed.
@@ -70,6 +82,12 @@ See [CalendarOS](CALENDAROS.md) for the initial planning model, operating ceremo
 - Prioritize shows in Idaho.
 - Include Utah when the artist or show is big enough to justify the drive.
 - Avoid duplicate discoveries when multiple sources list the same show.
+
+#### Predict shows and surface early ticket opportunities
+
+- Use favorite artists, genre preferences, and available tour signals to forecast likely concerts and recommend relevant announced shows, including artists the user may enjoy.
+- Label forecasts with their evidence and uncertainty. Match them to official announcements when available and surface confirmed presales and public on-sale dates early enough to plan a purchase.
+- Share relevant local discoveries with [EventOS](EVENTOS.md).
 
 #### Build a concert decision queue
 
