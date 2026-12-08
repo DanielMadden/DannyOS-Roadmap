@@ -239,6 +239,7 @@ ContactOS is the umbrella system for friends, family, acquaintances, work relati
 
 - Store every contact in one place across iOS, Android, and Windows.
 - Track names, contact methods, birthdays, relationship type, location, and current life context.
+- Store social handles and profile links, including contacts known only through social media.
 - Distinguish local people from people who live elsewhere.
 - Track the city or area someone is in without putting private location data in the public roadmap.
 - Merge duplicate records without losing history.
@@ -297,6 +298,14 @@ ContactOS is the umbrella system for friends, family, acquaintances, work relati
 - Use Gmail only for explicitly approved signals and never expose private correspondence in the public roadmap.
 
 See [ContactOS](CONTACTOS.md) for the initial product definition and scoring model.
+
+### SocialOS
+
+**Goal:** Keep up with posts from selected people without having to browse a general-purpose social feed.
+
+SocialOS should use ContactOS to build a private watchlist and notify the user about new posts from selected accounts. Instagram and Facebook are the initial platforms to evaluate.
+
+See [SocialOS](SOCIALOS.md) for watchlist, notification, and platform access requirements.
 
 ### MessageOS
 

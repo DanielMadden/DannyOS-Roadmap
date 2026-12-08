@@ -114,6 +114,10 @@ No single low score should automatically produce a major recommendation. Recent 
 
 ## Unified contacts
 
+ContactOS should support social-only contacts, with no phone number or email required. A contact can have multiple accounts on the same or different platforms, such as Instagram and Facebook. Each account can record its platform, handle, profile link, and optional display name. Account links should be confirmed before merging identity records, and handle changes should be correctable.
+
+ContactOS should let the user select which people and accounts to follow in [SocialOS](SOCIALOS.md). Relationship tags and priorities can suggest people for review. The watchlist and linked identities should remain private.
+
 ContactOS should eventually become the private source of truth across iOS, Android, and Windows while syncing safely with the platforms I use.
 
 The first version should focus on importing, matching, and deduplicating contacts rather than immediately replacing native contact systems. It should preserve source identifiers so sync can be reversible and auditable.
