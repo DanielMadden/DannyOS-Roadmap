@@ -367,6 +367,14 @@ Core capabilities include:
 
 See [DatingOS](DATINGOS.md) for the initial product definition, scoring boundaries, integration model, and delivery sequence.
 
+### VoiceOS
+
+**Goal:** Make DannyOS accessible through a hands-free, context-aware personal voice assistant on mobile devices and eventually throughout the home.
+
+VoiceOS should provide a configurable voice and personality, shared DannyOS context, low-friction capture of notes and tasks, and permission-aware execution of workflows. Home Assistant and compatible repurposed Echo hardware are initial integration paths to evaluate.
+
+See [VoiceOS](VOICEOS.md) for the project concept, inspiration reels, Echo Dot Assist repository, privacy boundaries, and proposed delivery sequence.
+
 ## Historical idea backlog
 
 Earlier Life OS and personal-system documents contain additional product concepts that have not yet been validated or promoted into the active roadmap. These ideas are preserved in [Historical Ideas](HISTORICAL-IDEAS.md) for future review.
