@@ -371,9 +371,9 @@ See [DatingOS](DATINGOS.md) for the initial product definition, scoring boundari
 
 **Goal:** Make DannyOS accessible through a hands-free, context-aware personal voice assistant on mobile devices and eventually throughout the home.
 
-VoiceOS should provide a configurable voice and personality, shared DannyOS context, low-friction capture of notes and tasks, and permission-aware execution of workflows. Home Assistant and compatible repurposed Echo hardware are initial integration paths to evaluate.
+VoiceOS should provide a configurable voice and personality, shared DannyOS context, low-friction capture of notes and tasks, and permission-aware execution of workflows. Home Assistant and compatible repurposed Echo hardware are initial integration paths to evaluate. An optional wearable vision assistant, initially prototyped with an iPhone and Mac using VisionClaude, is a parallel exploration.
 
-See [VoiceOS](VOICEOS.md) for the project concept, inspiration reels, Echo Dot Assist repository, privacy boundaries, and proposed delivery sequence.
+See [VoiceOS](VOICEOS.md) for the project concept, inspiration reels, Echo Dot Assist and VisionClaude repositories, privacy boundaries, and proposed delivery sequence.
 
 ## Historical idea backlog
 
