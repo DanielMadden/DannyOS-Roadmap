@@ -371,7 +371,7 @@ See [DatingOS](DATINGOS.md) for the initial product definition, scoring boundari
 
 **Goal:** Make DannyOS accessible through a hands-free, context-aware personal voice assistant on mobile devices and eventually throughout the home.
 
-VoiceOS should provide a configurable voice and personality, shared DannyOS context, low-friction capture of notes and tasks, and permission-aware execution of workflows. Home Assistant and compatible repurposed Echo hardware are initial integration paths to evaluate. An optional wearable vision assistant, initially prototyped with an iPhone and Mac using VisionClaude, is a parallel exploration.
+VoiceOS should be an always-available, mobile-first assistant with a shared identity, personal context, low-friction capture, and permission-aware workflow execution across devices. The Android phone is the preferred portable gateway to DannyOS; earbuds, Even Realities display glasses, Meta camera/display glasses, and Home Assistant/Echo hardware are candidate endpoints. VisionClaude provides an additional wearable vision prototype path. Hardware choices remain open.
 
 See [VoiceOS](VOICEOS.md) for the project concept, inspiration reels, Echo Dot Assist and VisionClaude repositories, privacy boundaries, and proposed delivery sequence.
 
