@@ -14,3 +14,7 @@ TravelOS helps the user get ready for a trip, keep flexible plans in one place, 
 - Build and save an editable pre-itinerary ahead of departure. Keep confirmed commitments, tentative options, and open time visible so the user can plan ahead and still decide what to do on the day.
 - Bring in nearby activities from [EventOS](EVENTOS.md), add ideas manually, and revisit or rearrange them during the trip.
 - Let the user move an option from saved to booking needed to booked. Help book selected events, activities, and reservations, showing timing, cost, and terms where available and getting approval before purchase or reservation. Save the confirmation and pass confirmed commitments to CalendarOS.
+
+## Friends along the journey (P0 dependency)
+
+Integrate with [ContactOS / FriendOS](CONTACTOS.md), currently a top-priority DannyOS initiative. When choosing destinations or editing an itinerary, show friends with matching home bases, current stays or expected future presence during the travel dates. Distinguish confirmed, likely, stale and unknown locations; suggest checking in before assuming availability. Offer a private visit shortlist and tentative meetups, and transfer confirmed plans to CalendarOS only after approval. Help identify worthwhile reunion opportunities along a route, without automatically contacting people or exposing their private location records.
