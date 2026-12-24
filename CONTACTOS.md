@@ -2,6 +2,8 @@
 
 ContactOS is the people layer of DannyOS. FriendOS lives inside it.
 
+**Priority: P0 — top-priority DannyOS initiative (2026-12-24).** Prioritize the travel-aware friendship directory and rapid contact capture as the first delivery slice. Travel is now a major part of life, and the system must help preserve friendships formed around the world and intentionally reconnect in person.
+
 ## Intent
 
 I am not naturally good at maintaining friendships. I forget to reach out, and I sometimes forget how much I enjoy spending time with someone. I can also keep spending time with people I do not enjoy simply because the pattern already exists.
@@ -18,6 +20,26 @@ ContactOS should give me better memory and better signals. It should help me dec
 - Anyone else I have meaningfully interacted with and may want to remember
 
 Each person can have a relationship type, closeness level, local/remote status, city or general area, contact information, birthday, important context, and interaction history.
+
+## Global friendship and travel network (P0)
+
+- Capture a new friend in seconds on mobile, ideally through Android-first quick entry, contact sharing, or VoiceOS. A name or social handle is enough to start; enrich later.
+- Distinguish where someone is **from** (city/country), where we **met** (city/country, date, optional trip/event and context), where they **currently live or are staying**, and where they **expect to be in the future**.
+- Support multiple home bases and time-bound future travel or relocation plans rather than a single permanent location.
+- Record date ranges, last-confirmed date, source (self-reported or manually recorded), and uncertainty. Clearly distinguish confirmed location, likely future location, and unknown or stale information.
+- Provide a private map and searchable list of friends by country, city, meeting location, home base, or expected presence during a chosen date range.
+- Integrate with [TravelOS](TRAVELOS.md): when a destination or itinerary is considered, surface friends who live there, expect to be nearby, or could reasonably be visited along the route.
+- Support a visit/reconnect shortlist, suggested check-ins and visit plans, and calendar coordination via CalendarOS. Ask before contacting anyone or making commitments.
+- Make it easy to remember the context of how we met, shared memories and interests, and preferred ways to contact each other through ContactOS, SocialOS and MessageOS.
+- Keep locations city/region-level by default, based on voluntarily shared or manually entered information; no covert tracking or scraping. Keep all actual records in private storage, not this public repository.
+
+### P0 delivery sequence
+
+1. Mobile-first contact capture and deduplication (social handle optional).
+2. Structured origin, meeting and location history, including future plans and confirmation status.
+3. Private map and location/date search.
+4. TravelOS destination and itinerary matching, with a reconnect shortlist and reminders.
+5. Optional consent-aware updates and approved outreach assistance.
 
 ## Proposed scoring model
 
@@ -141,6 +163,8 @@ Access should be encrypted, permissioned, exportable, and deletable. Integration
 
 ## Definition-readiness checklist
 
+- [ ] Define the P0 travel-aware contact/location model, mobile capture flow, map and TravelOS matching rules.
+- [ ] Define freshness and confidence rules for current and future location records.
 - [ ] Confirm whether ContactOS remains the umbrella with FriendOS inside it.
 - [ ] Define relationship types and whether one person can have more than one.
 - [ ] Define the interaction types that can receive scores.
