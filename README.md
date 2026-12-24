@@ -229,6 +229,24 @@ Core capabilities include:
 
 See [PurchaseOS](PURCHASEOS.md) for the proposed decision policy, review questions, enforcement model, financial context, and delivery sequence.
 
+### AssetOS
+
+**Goal:** Build a private inventory of possessions, estimate realistic net resale value, and delegate as much of the downsizing and selling process as possible to AI.
+
+AssetOS should allow a user to explore selling some or nearly all possessions without committing to sell them. The AI should perform market research, prepare and manage listings, handle routine buyer interactions, and negotiate offers within explicitly authorized boundaries.
+
+Core capabilities include:
+
+- AI-assisted possession discovery from approved receipts, purchase history, photographs, and room scans.
+- A canonical ownership inventory and separate sale-consideration queue with bulk review and protected items.
+- Evidence-based resale estimates, recommended asking prices, net-proceeds floors, marketplace selection, and liquidation scenarios.
+- Cross-marketplace listing creation, synchronization, repricing, and lifecycle tracking where supported.
+- Autonomous buyer qualification, routine responses, lowball rejection, and counteroffers within scoped sale mandates.
+- Exception-only review, safe fulfillment coordination, verified payments, and realized net-proceeds reconciliation.
+- Integration with FinanceOS, PurchaseOS, MessageOS, CalendarOS, Gmail, and private self-hosted storage.
+
+See [AssetOS](ASSETOS.md) for the proposed inventory, valuation, marketplace, negotiation, authorization, fulfillment, and delivery models.
+
 ### ContactOS
 
 **Goal:** Provide one private, unified view of meaningful personal and professional relationships and support more intentional relationship maintenance.
