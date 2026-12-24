@@ -33,6 +33,8 @@ See [Development Workflow](DEVELOPMENT-WORKFLOW.md) for role boundaries, handoff
 
 ## Feature roadmap
 
+**Current top priority (P0): [ContactOS / FriendOS](CONTACTOS.md)** — build a travel-aware global friendship network first, with fast mobile contact capture, origin and meeting history, current and expected future locations, and TravelOS integration for reconnecting in person.
+
 ### CalendarOS
 
 **Goal:** Allocate time intentionally across commitments, tasks, relationships, health, maintenance, relaxation, and recovery while allowing the schedule to adapt when reality changes.
@@ -247,7 +249,7 @@ Core capabilities include:
 
 See [AssetOS](ASSETOS.md) for the proposed inventory, valuation, marketplace, negotiation, authorization, fulfillment, and delivery models.
 
-### ContactOS
+### ContactOS — P0
 
 **Goal:** Provide one private, unified view of meaningful personal and professional relationships and support more intentional relationship maintenance.
 
@@ -258,8 +260,10 @@ ContactOS is the umbrella system for friends, family, acquaintances, work relati
 - Store every contact in one place across iOS, Android, and Windows.
 - Track names, contact methods, birthdays, relationship type, location, and current life context.
 - Store social handles and profile links, including contacts known only through social media.
-- Distinguish local people from people who live elsewhere.
-- Track the city or area someone is in without putting private location data in the public roadmap.
+- Distinguish where someone is from, where and when we met, their current home base or stay, and their expected future locations (with dates and confidence).
+- Provide fast Android-first capture, a private global friend map, and city/country/date-based search.
+- Integrate with TravelOS to surface friends at destinations or along an itinerary, prioritize reconnection and visits, and coordinate approved plans through CalendarOS.
+- Keep real contact and location data private; never publish it in this roadmap.
 - Merge duplicate records without losing history.
 
 #### Support friendship maintenance
